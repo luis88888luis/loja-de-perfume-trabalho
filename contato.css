@@ -1,0 +1,90 @@
+.open {
+    width: 100%;
+    height: 60px;
+    background-color: #000000;
+  }
+*{
+    margin: 0;
+
+    box-sizing: border-box;
+}
+.nav-logo {
+  width: 20%;  
+  vertical-align: middle;
+}
+
+.nav-logo img {
+  width: 66.81px;
+  height: 79.38px;
+}
+
+.nav-link {  
+  font-size: 13px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+.nav {
+  margin-right: 130px;
+  display: inline-block;
+ text-align: center;
+}
+.nav2{
+  text-align: center;
+}
+.what{ 
+  margin-top: 450px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  height: 20vh;
+  width: 200px;
+}
+.numero{
+  font-size: 22px;
+  text-align: center;
+}
+.tel{
+ 
+  height: 20vh;
+  width: 200px;
+  margin-top: -135px;
+}
+.tel2{
+  margin-top: -70px;
+  font-size: 22px;
+}
+.tel222{
+ 
+  height: 20vh;
+  width: 200px;
+  right: 20%;
+}
+
+.email{
+  display: flex;
+  align-items: baseline;
+}
+
+.contato {
+  margin-top: 340px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 1000px;
+  display: grid;
+  grid-template-columns: 1fr 5fr 1fr 5fr 1fr 5fr ;
+  justify-items: center;
+  align-items: center;
+}
+
+
+.contato>img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+
+}
+.ajuda{ font-size: 50px;
+  text-align: center;
+}

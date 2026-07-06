@@ -1,0 +1,50 @@
+.open {
+    width: 100%;
+    height: 60px;
+    background-color: #000000;
+  }
+*{
+    margin: 0;
+
+    box-sizing: border-box;
+}
+.nav-logo {
+  width: 20%;  
+  vertical-align: middle;
+}
+
+.nav-logo img {
+  width: 66.81px;
+  height: 79.38px;
+}
+
+.nav-link {  
+  font-size: 13px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+.nav {
+  margin-right: 130px;
+  display: inline-block;
+ text-align: center;
+}
+.nav2{
+  text-align: center;
+}
+.img{
+    width: 700px;
+    height: 700px;
+}
+.amazing{
+  padding-left: 550px;
+}
+.low{
+
+  font-size: 60px;
+  padding-left: 650px;
+}
+.lll{
+  color: #000000;
+}
